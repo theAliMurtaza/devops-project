@@ -11,7 +11,7 @@ describe('POST /stock - Stock Calculation', () => {
     expect(response.body).toEqual({
       quantity: 100,
       sold: 35,
-      remainingStock: 999,
+      remainingStock: 65,
     });
   });
 
